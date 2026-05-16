@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>测试站点</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <span class="logo">TestSite</span>
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#features">特性</a></li>
+        <li><a href="#about">关于</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Hello, GitHub Pages</h1>
+      <p>这是一个用于测试 GitHub 部署的静态网站</p>
+      <button id="learnMore">了解更多</button>
+    </section>
+
+    <section id="features">
+      <h2>特性</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>轻量</h3>
+          <p>纯 HTML + CSS + JS，无需任何框架或构建工具。</p>
+        </div>
+        <div class="card">
+          <h3>响应式</h3>
+          <p>适配桌面端和移动端，在任何设备上都能良好显示。</p>
+        </div>
+        <div class="card">
+          <h3>即部署</h3>
+          <p>直接推送到 GitHub，即可通过 GitHub Pages 访问。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>关于</h2>
+      <p>本站仅用于测试目的。创建于 <span id="year"></span> 年。</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="footerYear"></span> TestSite. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
